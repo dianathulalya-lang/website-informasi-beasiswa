@@ -1,85 +1,108 @@
 # WEBSITE INFORMASI BEASISWA MAHASISWA
 
-## Identitas Mahasiswa
+## 1. Identitas Mahasiswa
+
 - **Nama:** [Alya Dianathul Islami]
 - **NIM:** [241091700259]
 - **Kelas:** [REG C 05SISE003]
-- **Mata Kuliah:** REKAYASA WEB
+- **Mata Kuliah:** Pemrograman Web 
+- **Jenis Proyek:** Ujian Akhir Semester (UAS)
+- **Tema:** Website Informasi Beasiswa Mahasiswa
 
-## Deskripsi Project
-Website Informasi Beasiswa Mahasiswa merupakan website yang dibuat untuk membantu mahasiswa memperoleh informasi mengenai berbagai jenis beasiswa. Website ini menyediakan informasi mengenai nama beasiswa, penyedia, persyaratan, dokumen yang dibutuhkan, jadwal, serta panduan pendaftaran.
+## 2. Deskripsi Website
 
-Website ini dikembangkan menggunakan HTML, CSS, JavaScript, jQuery, DOM, Event Handling, dan AJAX dengan sumber data JSON.
+Website Informasi Beasiswa Mahasiswa merupakan sebuah website yang dibuat untuk membantu mahasiswa memperoleh informasi mengenai berbagai pilihan beasiswa. Website ini menyediakan informasi mengenai jenis beasiswa, penyedia beasiswa, persyaratan, dokumen yang dibutuhkan, jadwal, serta panduan pendaftaran.
 
-## Fitur Website
-1. Halaman beranda.
-2. Menampilkan informasi beasiswa.
-3. Pencarian beasiswa.
-4. Filter kategori beasiswa.
-5. Melihat detail beasiswa.
-6. Panduan pendaftaran.
-7. Informasi dokumen persyaratan.
-8. Formulir pendaftaran mahasiswa.
-9. Validasi formulir.
-10. Notifikasi keberhasilan dan kesalahan.
-11. Menampilkan data pendaftar.
-12. Menghapus data pendaftar.
-13. Penyimpanan data menggunakan LocalStorage.
-14. Tampilan responsif untuk desktop dan mobile.
+Website ini dirancang dengan tampilan yang modern, sederhana, responsif, dan menggunakan kombinasi warna burgundy, olive green, serta putih.
 
-## Teknologi yang Digunakan
+## 3. Tujuan Pembuatan
+
+1. Mempermudah mahasiswa mencari informasi beasiswa.
+2. Menyediakan informasi persyaratan dan dokumen pendaftaran.
+3. Mempermudah mahasiswa melakukan simulasi pendaftaran beasiswa.
+4. Menerapkan HTML, CSS, JavaScript, DOM, Event Handling, jQuery, dan AJAX dalam pengembangan website.
+
+## 4. Fitur Website
+
+1. **Beranda:** Menampilkan informasi dan pengenalan website.
+2. **Daftar Beasiswa:** Menampilkan berbagai pilihan beasiswa.
+3. **Pencarian Beasiswa:** Memudahkan pengguna mencari beasiswa.
+4. **Filter Kategori:** Menampilkan beasiswa berdasarkan kategori.
+5. **Detail Beasiswa:** Menampilkan deskripsi dan persyaratan beasiswa.
+6. **Panduan Pendaftaran:** Memberikan langkah-langkah pendaftaran.
+7. **Dokumen Persyaratan:** Menampilkan dokumen yang perlu dipersiapkan.
+8. **Formulir Pendaftaran:** Memungkinkan pengguna mengisi data pendaftaran.
+9. **Validasi Form:** Memeriksa kelengkapan dan format data.
+10. **Notifikasi:** Menampilkan pemberitahuan keberhasilan atau kesalahan.
+11. **Data Pendaftar:** Menampilkan data yang sudah dimasukkan.
+12. **Hapus Data:** Memungkinkan pengguna menghapus data pendaftar.
+
+## 5. Teknologi yang Digunakan
+
 - HTML5
 - CSS3
 - JavaScript
-- jQuery
 - DOM Manipulation
 - Event Handling
+- jQuery
 - AJAX
 - JSON
 - LocalStorage
-- Visual Studio Code
+- GitHub
+- GitHub Pages
 
-## Struktur Folder
+## 6. Struktur Folder dan File
+
 ```text
-website_beasiswa/
+website-informasi-beasiswa/
+│
 ├── index.html
+├── README.md
+│
 ├── css/
 │   └── style.css
+│
 ├── js/
 │   └── script.js
+│
 ├── data/
 │   └── beasiswa.json
-├── dokumentasi/
-│   ├── 01-beranda.png
-│   ├── 02-informasi-beasiswa.png
-│   ├── 03-pencarian-filter.png
-│   ├── 04-detail-beasiswa.png
-│   ├── 05-panduan.png
-│   ├── 06-dokumen.png
-│   ├── 07-form-pendaftaran.png
-│   ├── 08-validasi.png
-│   ├── 09-pendaftaran-berhasil.png
-│   ├── 10-data-pendaftar.png
-│   └── 11-hapus-data.png
-└── README.md
+│
+└── Screenshot Dokumentasi/
+    ├── 01-beranda.png
+    ├── 02-informasi-beasiswa.png
+    ├── 03-pencarian-filter.png
+    ├── 04-detail-beasiswa.png
+    ├── 05-panduan.png
+    ├── 06-dokumen.png
+    ├── 07-form-pendaftaran.png
+    ├── 08-validasi.png
+    ├── 09-pendaftaran-berhasil.png
+    ├── 10-data-pendaftar.png
+    └── 11-hapus-data.png
 ```
 
-## Dokumentasi Website
+## 7. Cara Menjalankan Website
 
-Screenshot tampilan website dapat dilihat pada folder `dokumentasi`.
-
-## Cara Menjalankan Website
-1. Download atau clone repository ini.
+1. Download atau clone repository project.
 2. Buka folder project menggunakan Visual Studio Code.
-3. Instal ekstensi Live Server jika belum tersedia.
-4. Klik kanan file `index.html`.
-5. Pilih Open with Live Server.
-6. Website akan terbuka melalui browser.
+3. Pastikan seluruh file dan folder berada pada struktur yang benar.
+4. Jalankan file `index.html` menggunakan ekstensi Live Server.
+5. Website akan terbuka melalui browser.
 
-## Video Tutorial
-Link video tutorial: [Masukkan link Google Drive atau YouTube]
+## 8. Link Website dan Repository
 
-## Catatan
-Data pendaftaran pada project ini disimpan menggunakan LocalStorage browser dan bukan database server.
+- **Website Online:** https://dianathulalya-lang.github.io/website-informasi-beasiswa/
+- **GitHub Repository:** https://github.com/dianathulalya-lang/website-informasi-beasiswa
 
-Informasi beasiswa pada website merupakan informasi contoh untuk kebutuhan demonstrasi. Calon pendaftar harus memeriksa informasi terbaru melalui penyedia beasiswa resmi.
+## 9. Video Tutorial
+
+Link video tutorial penjelasan website:
+
+[https://drive.google.com/file/d/1Nlh7b3howIIs6T2BSjV_4fDChoMtqBlP/view?usp=sharing]
+
+## 10. Kesimpulan
+
+Pembuatan Website Informasi Beasiswa Mahasiswa merupakan penerapan materi Pemrograman Web 1 dalam bentuk proyek website interaktif. Melalui proyek ini, berbagai teknologi seperti HTML, CSS, JavaScript, DOM, Event Handling, jQuery, AJAX, dan JSON diterapkan untuk membangun website yang informatif dan responsif.
+
+Website ini diharapkan dapat membantu mahasiswa memperoleh informasi beasiswa dengan lebih mudah serta memberikan pengalaman penggunaan formulir pendaftaran secara interaktif.
