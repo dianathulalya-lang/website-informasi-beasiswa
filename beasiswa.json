@@ -1,0 +1,135 @@
+
+[
+    {
+        "id": 1,
+        "nama": "KIP Kuliah",
+        "kategori": "Ekonomi",
+        "penyedia": "Pemerintah Indonesia",
+        "ikon": "fa-graduation-cap",
+        "deskripsi": "Program bantuan pendidikan bagi calon mahasiswa yang memiliki keterbatasan ekonomi dan potensi akademik.",
+        "persyaratan": [
+            "Lulusan SMA atau sederajat sesuai ketentuan tahun pendaftaran",
+            "Memiliki potensi akademik yang baik",
+            "Memenuhi persyaratan ekonomi",
+            "Diterima di perguruan tinggi yang memenuhi ketentuan program"
+        ],
+        "dokumen": [
+            "KTP",
+            "Kartu Keluarga",
+            "Ijazah atau surat keterangan lulus",
+            "Dokumen pendukung ekonomi"
+        ],
+        "jadwal": "Mengikuti jadwal resmi KIP Kuliah",
+        "website": "https://kip-kuliah.kemdiktisaintek.go.id/"
+    },
+    {
+        "id": 2,
+        "nama": "Beasiswa Unggulan",
+        "kategori": "Prestasi",
+        "penyedia": "Kementerian Pendidikan",
+        "ikon": "fa-award",
+        "deskripsi": "Program beasiswa untuk mendukung mahasiswa berprestasi agar dapat melanjutkan pendidikan.",
+        "persyaratan": [
+            "Memenuhi kriteria program yang dibuka",
+            "Memiliki prestasi akademik atau nonakademik sesuai ketentuan",
+            "Memenuhi persyaratan administrasi",
+            "Mengikuti proses seleksi"
+        ],
+        "dokumen": [
+            "KTP",
+            "Kartu mahasiswa",
+            "Transkrip nilai",
+            "Sertifikat prestasi",
+            "Esai"
+        ],
+        "jadwal": "Periksa pengumuman resmi penyelenggara",
+        "website": "https://beasiswaunggulan.kemdikbud.go.id/"
+    },
+    {
+        "id": 3,
+        "nama": "Beasiswa Bank Indonesia",
+        "kategori": "Akademik",
+        "penyedia": "Bank Indonesia",
+        "ikon": "fa-building-columns",
+        "deskripsi": "Program bantuan pendidikan bagi mahasiswa perguruan tinggi mitra Bank Indonesia.",
+        "persyaratan": [
+            "Mahasiswa aktif perguruan tinggi mitra",
+            "Memenuhi batas semester dan IPK yang ditetapkan",
+            "Aktif dalam kegiatan organisasi atau sosial sesuai ketentuan",
+            "Lolos proses seleksi"
+        ],
+        "dokumen": [
+            "KTP",
+            "KTM",
+            "Transkrip nilai",
+            "Surat rekomendasi",
+            "Esai"
+        ],
+        "jadwal": "Mengikuti pengumuman masing-masing perguruan tinggi mitra",
+        "website": "https://www.bi.go.id/"
+    },
+    {
+        "id": 4,
+        "nama": "Beasiswa LPDP",
+        "kategori": "Pemerintah",
+        "penyedia": "Lembaga Pengelola Dana Pendidikan",
+        "ikon": "fa-globe",
+        "deskripsi": "Program pendanaan pendidikan untuk studi lanjut sesuai skema dan ketentuan LPDP.",
+        "persyaratan": [
+            "Memenuhi persyaratan skema yang dipilih",
+            "Memenuhi persyaratan akademik",
+            "Memenuhi persyaratan bahasa jika diwajibkan",
+            "Mengikuti tahapan seleksi LPDP"
+        ],
+        "dokumen": [
+            "KTP",
+            "Ijazah",
+            "Transkrip nilai",
+            "Sertifikat bahasa jika diwajibkan",
+            "Esai"
+        ],
+        "jadwal": "Mengikuti jadwal seleksi resmi LPDP",
+        "website": "https://lpdp.kemenkeu.go.id/"
+    },
+    {
+        "id": 5,
+        "nama": "Beasiswa Prestasi Kampus",
+        "kategori": "Prestasi",
+        "penyedia": "Contoh program kampus",
+        "ikon": "fa-medal",
+        "deskripsi": "Contoh program bantuan pendidikan bagi mahasiswa dengan pencapaian akademik atau nonakademik.",
+        "persyaratan": [
+            "Mahasiswa aktif",
+            "Memiliki prestasi yang dapat dibuktikan",
+            "Memenuhi ketentuan perguruan tinggi"
+        ],
+        "dokumen": [
+            "KTM",
+            "Transkrip nilai",
+            "Sertifikat prestasi"
+        ],
+        "jadwal": "Contoh jadwal: mengikuti pengumuman kampus",
+        "website": ""
+    },
+    {
+        "id": 6,
+        "nama": "Beasiswa Bantuan Pendidikan",
+        "kategori": "Ekonomi",
+        "penyedia": "Contoh program bantuan",
+        "ikon": "fa-hand-holding-heart",
+        "deskripsi": "Contoh program bantuan biaya pendidikan bagi mahasiswa yang membutuhkan dukungan finansial.",
+        "persyaratan": [
+            "Mahasiswa aktif",
+            "Memenuhi kriteria ekonomi",
+            "Mengikuti ketentuan penyelenggara"
+        ],
+        "dokumen": [
+            "KTM",
+            "KTP",
+            "Kartu Keluarga",
+            "Surat keterangan penghasilan"
+        ],
+        "jadwal": "Contoh jadwal: mengikuti pengumuman penyelenggara",
+        "website": ""
+    }
+]

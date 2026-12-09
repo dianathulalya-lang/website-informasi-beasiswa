@@ -1,0 +1,723 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BeasiswaKita | Informasi Beasiswa Mahasiswa</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+
+    <a href="#beranda" class="logo">
+        <i class="fa-solid fa-graduation-cap"></i>
+        Beasiswa<span>Kita</span>
+    </a>
+
+    <nav id="navMenu">
+        <a href="#beranda">Beranda</a>
+        <a href="#beasiswa">Beasiswa</a>
+        <a href="#panduan">Panduan</a>
+        <a href="#pendaftaran">Pendaftaran</a>
+    </nav>
+
+    <a href="#pendaftaran" class="nav-button">
+        Daftar Sekarang
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+</header>
+
+
+<main>
+
+    <!-- ================= BERANDA ================= -->
+    <section class="hero" id="beranda">
+
+        <div class="hero-content">
+
+            <span class="eyebrow">
+                <i class="fa-solid fa-star"></i>
+                Wujudkan Masa Depanmu
+            </span>
+
+            <h1>
+                Temukan Beasiswa,<br>
+                <span>Raih Impianmu.</span>
+            </h1>
+
+            <p>
+                Temukan berbagai informasi beasiswa mahasiswa, mulai dari
+                persyaratan, jadwal pendaftaran, hingga dokumen yang dibutuhkan.
+                Persiapkan masa depan pendidikanmu bersama BeasiswaKita.
+            </p>
+
+            <div class="hero-actions">
+
+                <a href="#beasiswa" class="btn-primary">
+                    Jelajahi Beasiswa
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <a href="#panduan" class="btn-outline">
+                    Pelajari Panduan
+                </a>
+
+            </div>
+
+            <div class="hero-note">
+                <i class="fa-solid fa-circle-check"></i>
+                Informasi beasiswa dalam satu tempat
+            </div>
+
+        </div>
+
+
+        <!-- GAMBAR BERANDA -->
+        <div class="hero-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=85"
+                alt="Mahasiswa sedang belajar bersama"
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=1200&q=85';"
+            >
+
+            <div class="floating-card">
+
+                <i class="fa-solid fa-award"></i>
+
+                <div>
+                    <strong>Peluang Lebih Luas</strong>
+                    <small>Mulai perjalanan suksesmu</small>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= STATISTIK ================= -->
+    <section class="stats">
+
+        <div class="stat-item">
+
+            <i class="fa-solid fa-book-open"></i>
+
+            <div>
+                <h3 id="totalScholarships">6</h3>
+                <p>Informasi Beasiswa</p>
+            </div>
+
+        </div>
+
+
+        <div class="stat-item">
+
+            <i class="fa-solid fa-layer-group"></i>
+
+            <div>
+                <h3>4+</h3>
+                <p>Kategori Beasiswa</p>
+            </div>
+
+        </div>
+
+
+        <div class="stat-item">
+
+            <i class="fa-solid fa-file-circle-check"></i>
+
+            <div>
+                <h3>1</h3>
+                <p>Platform Informasi</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= INFORMASI BEASISWA ================= -->
+    <section class="section" id="beasiswa">
+
+        <div class="section-heading">
+
+            <span class="section-label">
+                PILIH KESEMPATANMU
+            </span>
+
+            <h2>
+                Informasi <span>Beasiswa</span>
+            </h2>
+
+            <p>
+                Jelajahi pilihan beasiswa dan temukan yang sesuai
+                dengan kebutuhanmu.
+            </p>
+
+        </div>
+
+
+        <!-- PENCARIAN DAN FILTER -->
+        <div class="search-area">
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Cari nama beasiswa..."
+                >
+
+            </div>
+
+
+            <select id="categoryFilter">
+
+                <option value="Semua">Semua Kategori</option>
+                <option value="Pemerintah">Pemerintah</option>
+                <option value="Akademik">Akademik</option>
+                <option value="Ekonomi">Ekonomi</option>
+                <option value="Prestasi">Prestasi</option>
+
+            </select>
+
+        </div>
+
+
+        <!-- KARTU BEASISWA DARI JSON -->
+        <div id="scholarshipList" class="scholarship-grid">
+
+            <p class="loading">
+                Memuat informasi beasiswa...
+            </p>
+
+        </div>
+
+
+        <p class="data-note">
+            Catatan: Informasi ini merupakan data contoh untuk demonstrasi.
+            Periksa situs resmi penyedia sebelum melakukan pendaftaran.
+        </p>
+
+    </section>
+
+
+    <!-- ================= PANDUAN ================= -->
+    <section class="guide-section" id="panduan">
+
+        <div class="section-heading">
+
+            <span class="section-label">
+                LANGKAH MUDAH
+            </span>
+
+            <h2>
+                Panduan <span>Pendaftaran</span>
+            </h2>
+
+            <p>
+                Ikuti tahapan berikut sebelum mengajukan beasiswa.
+            </p>
+
+        </div>
+
+
+        <div class="guide-grid">
+
+
+            <div class="guide-card">
+
+                <span class="step-number">01</span>
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <h3>Pilih Beasiswa</h3>
+
+                <p>
+                    Temukan beasiswa yang sesuai dengan kondisi
+                    dan kualifikasimu.
+                </p>
+
+            </div>
+
+
+            <div class="guide-card">
+
+                <span class="step-number">02</span>
+
+                <i class="fa-solid fa-clipboard-list"></i>
+
+                <h3>Periksa Persyaratan</h3>
+
+                <p>
+                    Baca ketentuan, jadwal, dan kriteria
+                    penerima beasiswa.
+                </p>
+
+            </div>
+
+
+            <div class="guide-card">
+
+                <span class="step-number">03</span>
+
+                <i class="fa-solid fa-folder-open"></i>
+
+                <h3>Siapkan Dokumen</h3>
+
+                <p>
+                    Lengkapi dokumen yang dibutuhkan
+                    sebelum pendaftaran.
+                </p>
+
+            </div>
+
+
+            <div class="guide-card">
+
+                <span class="step-number">04</span>
+
+                <i class="fa-solid fa-paper-plane"></i>
+
+                <h3>Kirim Pendaftaran</h3>
+
+                <p>
+                    Ajukan pendaftaran melalui jalur resmi
+                    penyedia beasiswa.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= DOKUMEN ================= -->
+    <section class="documents">
+
+        <div class="document-content">
+
+            <span class="section-label">
+                PERSIAPAN PENDAFTARAN
+            </span>
+
+            <h2>
+                Dokumen yang Perlu <span>Disiapkan</span>
+            </h2>
+
+            <p>
+                Pastikan dokumen berikut tersedia. Persyaratan sebenarnya
+                dapat berbeda pada setiap program beasiswa.
+            </p>
+
+        </div>
+
+
+        <div class="document-list">
+
+            <div>
+                <i class="fa-solid fa-check"></i>
+                Kartu Tanda Mahasiswa (KTM)
+            </div>
+
+            <div>
+                <i class="fa-solid fa-check"></i>
+                Kartu Tanda Penduduk (KTP)
+            </div>
+
+            <div>
+                <i class="fa-solid fa-check"></i>
+                Transkrip nilai atau KHS
+            </div>
+
+            <div>
+                <i class="fa-solid fa-check"></i>
+                Surat keterangan aktif kuliah
+            </div>
+
+            <div>
+                <i class="fa-solid fa-check"></i>
+                Surat keterangan penghasilan
+            </div>
+
+            <div>
+                <i class="fa-solid fa-check"></i>
+                Esai atau motivasi diri
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PENDAFTARAN ================= -->
+    <section class="section registration-section" id="pendaftaran">
+
+        <div class="section-heading">
+
+            <span class="section-label">
+                FORMULIR MAHASISWA
+            </span>
+
+            <h2>
+                Formulir <span>Pendaftaran</span>
+            </h2>
+
+            <p>
+                Isi data berikut untuk mencatat minat pendaftaran beasiswa.
+            </p>
+
+        </div>
+
+
+        <div class="form-container">
+
+            <form id="registrationForm">
+
+                <div class="form-grid">
+
+
+                    <!-- NAMA -->
+                    <div class="form-group">
+
+                        <label for="nama">
+                            Nama Lengkap
+                        </label>
+
+                        <input
+                            type="text"
+                            id="nama"
+                            placeholder="Masukkan nama lengkap"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- NIM -->
+                    <div class="form-group">
+
+                        <label for="nim">
+                            NIM
+                        </label>
+
+                        <input
+                            type="text"
+                            id="nim"
+                            placeholder="Masukkan NIM"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- EMAIL -->
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="nama@email.com"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- NOMOR TELEPON -->
+                    <div class="form-group">
+
+                        <label for="telepon">
+                            Nomor WhatsApp
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="telepon"
+                            placeholder="08xxxxxxxxxx"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- UNIVERSITAS -->
+                    <div class="form-group">
+
+                        <label for="universitas">
+                            Universitas
+                        </label>
+
+                        <input
+                            type="text"
+                            id="universitas"
+                            placeholder="Nama universitas"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- SEMESTER -->
+                    <div class="form-group">
+
+                        <label for="semester">
+                            Semester
+                        </label>
+
+                        <select id="semester" required>
+
+                            <option value="">
+                                Pilih semester
+                            </option>
+
+                            <option value="1">Semester 1</option>
+                            <option value="2">Semester 2</option>
+                            <option value="3">Semester 3</option>
+                            <option value="4">Semester 4</option>
+                            <option value="5">Semester 5</option>
+                            <option value="6">Semester 6</option>
+                            <option value="7">Semester 7</option>
+                            <option value="8">Semester 8</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- PILIHAN BEASISWA -->
+                    <div class="form-group full">
+
+                        <label for="pilihanBeasiswa">
+                            Pilihan Beasiswa
+                        </label>
+
+                        <select id="pilihanBeasiswa" required>
+
+                            <option value="">
+                                Pilih beasiswa
+                            </option>
+
+                            <option value="KIP Kuliah">
+                                KIP Kuliah
+                            </option>
+
+                            <option value="Beasiswa Unggulan">
+                                Beasiswa Unggulan
+                            </option>
+
+                            <option value="Beasiswa Bank Indonesia">
+                                Beasiswa Bank Indonesia
+                            </option>
+
+                            <option value="Beasiswa LPDP">
+                                Beasiswa LPDP
+                            </option>
+
+                            <option value="Beasiswa Prestasi Kampus">
+                                Beasiswa Prestasi Kampus
+                            </option>
+
+                            <option value="Beasiswa Bantuan Pendidikan">
+                                Beasiswa Bantuan Pendidikan
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- ALASAN -->
+                    <div class="form-group full">
+
+                        <label for="alasan">
+                            Alasan Mengikuti Beasiswa
+                        </label>
+
+                        <textarea
+                            id="alasan"
+                            rows="4"
+                            placeholder="Tuliskan alasan kamu mengikuti beasiswa..."
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+                </div>
+
+
+                <!-- TOMBOL KIRIM -->
+                <button type="submit" class="btn-primary submit-btn">
+
+                    Kirim Pendaftaran
+
+                    <i class="fa-solid fa-paper-plane"></i>
+
+                </button>
+
+
+                <p class="form-disclaimer">
+                    Formulir ini hanya menyimpan data contoh di browser,
+                    bukan mengirim permohonan resmi kepada penyedia beasiswa.
+                </p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= DATA PENDAFTAR ================= -->
+    <section class="section applicants-section">
+
+        <div class="section-heading">
+
+            <span class="section-label">
+                DATA TERSIMPAN
+            </span>
+
+            <h2>
+                Data <span>Pendaftar</span>
+            </h2>
+
+            <p>
+                Daftar minat pendaftaran yang tersimpan pada browser ini.
+            </p>
+
+        </div>
+
+
+        <div class="table-wrapper">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>No.</th>
+                        <th>Nama</th>
+                        <th>NIM</th>
+                        <th>Beasiswa</th>
+                        <th>Aksi</th>
+                    </tr>
+
+                </thead>
+
+
+                <tbody id="applicantTable">
+
+                    <tr>
+                        <td colspan="5" class="empty">
+                            Belum ada data pendaftar.
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+<footer>
+
+    <a href="#beranda" class="logo footer-logo">
+
+        <i class="fa-solid fa-graduation-cap"></i>
+
+        Beasiswa<span>Kita</span>
+
+    </a>
+
+
+    <p>
+        Temukan peluang pendidikan dan wujudkan masa depan
+        yang lebih baik bersama BeasiswaKita.
+    </p>
+
+
+    <div class="footer-bottom">
+
+        © 2026 BeasiswaKita.
+        Website Informasi Beasiswa Mahasiswa.
+
+    </div>
+
+</footer>
+
+
+<!-- ================= MODAL DETAIL ================= -->
+<div id="detailModal" class="modal">
+
+    <div class="modal-content">
+
+        <button
+            class="modal-close"
+            id="closeModal"
+            aria-label="Tutup"
+        >
+            &times;
+        </button>
+
+        <div id="modalBody"></div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= NOTIFIKASI ================= -->
+<div
+    id="toast"
+    class="toast"
+    role="status"
+    aria-live="polite"
+></div>
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<!-- JavaScript Utama -->
+<script src="js/script.js"></script>
+
+
+</body>
+</html>
